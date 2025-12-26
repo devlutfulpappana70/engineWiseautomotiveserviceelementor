@@ -1,0 +1,191 @@
+{
+    "version": "0.4",
+    "title": "Error 404",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "69bc11e3",
+            "settings": {
+                "flex_direction": "column",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1600,
+                    "sizes": []
+                },
+                "min_height": {
+                    "unit": "vh",
+                    "size": 100,
+                    "sizes": []
+                },
+                "min_height_tablet": {
+                    "unit": "vh",
+                    "size": "",
+                    "sizes": []
+                },
+                "min_height_mobile": {
+                    "unit": "vh",
+                    "size": "",
+                    "sizes": []
+                },
+                "flex_justify_content": "center",
+                "background_background": "classic",
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Hero-2-1.png",
+                    "id": 354,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "center center",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "cover",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "em",
+                    "top": "12",
+                    "right": "5",
+                    "bottom": "5",
+                    "left": "5",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "4",
+                    "right": "2",
+                    "bottom": "4",
+                    "left": "2",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "2",
+                    "right": "1",
+                    "bottom": "2",
+                    "left": "1",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary"
+                }
+            },
+            "elements": [
+                {
+                    "id": "7307bba8",
+                    "settings": {
+                        "title": "\"Oops! Page Not Found\"",
+                        "align": "center",
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow",
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=f74a39a",
+                            "typography_typography": "globals\/typography?id=fc19c9e"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "64bc874c",
+                    "settings": {
+                        "editor": "<p>Sorry, the page you\u2019re looking for doesn\u2019t exist.<\/p>",
+                        "align": "center",
+                        "_flex_align_self": "center",
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=292affe",
+                            "text_color": "globals\/colors?id=f74a39a"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "8ea6de1",
+                    "settings": {
+                        "text": "Go Home",
+                        "text_padding": {
+                            "unit": "px",
+                            "top": "16",
+                            "right": "40",
+                            "bottom": "16",
+                            "left": "40",
+                            "isLinked": false
+                        },
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=d97c851",
+                            "button_text_color": "globals\/colors?id=f74a39a",
+                            "background_color": "globals\/colors?id=primary",
+                            "hover_color": "globals\/colors?id=f74a39a",
+                            "button_background_hover_color": "globals\/colors?id=42fa5b4",
+                            "background_color_b": "",
+                            "border_color": ""
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "8",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_flex_align_self": "center",
+                        "_padding": {
+                            "unit": "em",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_padding_tablet": {
+                            "unit": "em",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_padding_mobile": {
+                            "unit": "em",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_animation": "bounceInUp",
+                        "animation_duration": "slow",
+                        "link": {
+                            "url": "https:\/\/kit.createbigsupply.com\/enginewise\/",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "button",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}

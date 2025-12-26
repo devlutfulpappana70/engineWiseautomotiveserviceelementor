@@ -1,0 +1,2169 @@
+{
+    "version": "0.4",
+    "title": "Book Appointment",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "3c796d86",
+            "settings": {
+                "flex_direction": "row",
+                "flex_gap": {
+                    "unit": "px",
+                    "size": 0,
+                    "column": "0",
+                    "row": "0"
+                },
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1600,
+                    "sizes": []
+                },
+                "min_height": {
+                    "unit": "vh",
+                    "size": 80,
+                    "sizes": []
+                },
+                "min_height_tablet": {
+                    "unit": "vh",
+                    "size": "",
+                    "sizes": []
+                },
+                "min_height_mobile": {
+                    "unit": "vh",
+                    "size": "",
+                    "sizes": []
+                },
+                "background_background": "classic",
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Hero-3-1.png",
+                    "id": 401,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "center center",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "cover",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "em",
+                    "top": "15",
+                    "right": "5",
+                    "bottom": "5",
+                    "left": "5",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "10",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "12",
+                    "right": "1",
+                    "bottom": "2",
+                    "left": "1",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary"
+                }
+            },
+            "elements": [
+                {
+                    "id": "7d1ec059",
+                    "settings": {
+                        "flex_direction": "column",
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 70
+                        },
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "flex_justify_content": "center",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "508d1bfe",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "5",
+                                    "right": "15",
+                                    "bottom": "5",
+                                    "left": "15",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 48,
+                                    "sizes": []
+                                },
+                                "flex_justify_content": "space-between",
+                                "flex_align_items": "center",
+                                "_flex_align_self": "flex-start",
+                                "__globals__": {
+                                    "background_color": "globals\/colors?id=30c9b49"
+                                },
+                                "width_tablet": {
+                                    "unit": "px",
+                                    "size": 390,
+                                    "sizes": []
+                                },
+                                "animation": "fadeInUp",
+                                "animation_duration": "slow"
+                            },
+                            "elements": [
+                                {
+                                    "id": "290ecdc8",
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "text": "Trustpilot",
+                                                "selected_icon": {
+                                                    "value": "icon icon-star-1",
+                                                    "library": "ekiticons"
+                                                },
+                                                "_id": "8f0e088"
+                                            }
+                                        ],
+                                        "__globals__": {
+                                            "icon_typography_typography": "globals\/typography?id=0bb828c",
+                                            "text_color": "globals\/colors?id=f74a39a",
+                                            "icon_color": "globals\/colors?id=7415dd9"
+                                        },
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 4,
+                                            "sizes": []
+                                        },
+                                        "icon_align": "center",
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "icon_self_align": "center",
+                                        "icon_self_vertical_align": "center",
+                                        "_flex_align_self_mobile": "center"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "2ca682e9",
+                                    "settings": {
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "icon_gap": {
+                                            "unit": "px",
+                                            "size": 4,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "icon_color": "globals\/colors?id=4640e4c"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "rating",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "469a817b",
+                                    "settings": {
+                                        "editor": "<p>5600+ 5 Stars<\/p>",
+                                        "align": "center",
+                                        "_flex_align_self": "center",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=0e1c549",
+                                            "text_color": "globals\/colors?id=f74a39a"
+                                        },
+                                        "text_color": "#FFFFFF"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "3ea9e5c",
+                            "settings": {
+                                "text": "Schedule your auto repair\n{{appointment today}}",
+                                "headtext_background_background": "classic",
+                                "wrap_headtext_background_background": "classic",
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "%",
+                                    "size": 56
+                                },
+                                "_flex_align_self": "flex-start",
+                                "__globals__": {
+                                    "head_typography_typography": "globals\/typography?id=fc19c9e",
+                                    "headtext_background_color": "globals\/colors?id=primary",
+                                    "wrap_head_typography_typography": "globals\/typography?id=fc19c9e",
+                                    "wrap_headtext_background_color": "globals\/colors?id=f74a39a"
+                                },
+                                "_element_custom_width_tablet": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "_element_custom_width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_flex_size": "none",
+                                "text_align": "left",
+                                "content_align": "start",
+                                "_animation": "fadeInUp",
+                                "animation_duration": "slow"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "rkit_advanced_heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "34347e3b",
+                            "settings": {
+                                "editor": "<p>Experience top-notch maintenance, repair, and diagnostics tailored to keep your vehicle running smoothly and safely<\/p>",
+                                "align": "left",
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "%",
+                                    "size": 69,
+                                    "sizes": []
+                                },
+                                "_flex_align_self": "flex-start",
+                                "__globals__": {
+                                    "typography_typography": "globals\/typography?id=292affe",
+                                    "text_color": "globals\/colors?id=f74a39a"
+                                },
+                                "_element_custom_width_tablet": {
+                                    "unit": "px",
+                                    "size": 1000,
+                                    "sizes": []
+                                },
+                                "_animation": "fadeInUp",
+                                "animation_duration": "slow"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "7bd0cf3e",
+                            "settings": {
+                                "ekit_button_middle_text": "Or",
+                                "ekit_double_button_align": "center",
+                                "ekit_dual_button_width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "ekit_dual_button_gap": {
+                                    "unit": "px",
+                                    "size": 14,
+                                    "sizes": []
+                                },
+                                "ekit_button_one_text": "Book Appointment",
+                                "ekit_button_two_text": "Explore More",
+                                "ekit_double_button_one_border_border": "solid",
+                                "ekit_double_button_one_border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "ekit_double_button_one_background_background": "classic",
+                                "ekit_double_button_one_padding": {
+                                    "unit": "px",
+                                    "top": "16",
+                                    "right": "40",
+                                    "bottom": "16",
+                                    "left": "40",
+                                    "isLinked": false
+                                },
+                                "ekit_double_button_one_hover_border_border": "solid",
+                                "ekit_double_button_one_hover_border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "ekit_double_button_one_hover_background_background": "classic",
+                                "ekit_double_button_two_border_border": "solid",
+                                "ekit_double_button_two_border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "ekit_double_button_two_background_background": "classic",
+                                "ekit_double_button_two_padding": {
+                                    "unit": "px",
+                                    "top": "16",
+                                    "right": "40",
+                                    "bottom": "16",
+                                    "left": "40",
+                                    "isLinked": false
+                                },
+                                "ekit_double_button_two_hover_border_border": "solid",
+                                "ekit_double_button_two_hover_border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "ekit_double_button_two_hover_background_background": "classic",
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "%",
+                                    "size": 58,
+                                    "sizes": []
+                                },
+                                "_flex_align_self": "flex-start",
+                                "__globals__": {
+                                    "ekit_double_button_one_typography_typography": "globals\/typography?id=d97c851",
+                                    "ekit_double_button_two_typography_typography": "globals\/typography?id=d97c851",
+                                    "ekit_double_button_one_background_color": "globals\/colors?id=primary",
+                                    "ekit_double_button_one_color": "globals\/colors?id=f74a39a",
+                                    "ekit_double_button_two_color": "globals\/colors?id=f74a39a",
+                                    "ekit_double_button_two_background_color": "globals\/colors?id=751bbcc",
+                                    "ekit_double_button_two_border_color": "globals\/colors?id=f74a39a",
+                                    "ekit_double_button_one_border_color": "globals\/colors?id=primary",
+                                    "ekit_double_button_two_hover_color": "globals\/colors?id=f74a39a",
+                                    "ekit_double_button_two_hover_background_color": "globals\/colors?id=primary",
+                                    "ekit_double_button_two_hover_border_color": "globals\/colors?id=primary",
+                                    "ekit_double_button_one_hover_color": "globals\/colors?id=f74a39a",
+                                    "ekit_double_button_one_hover_background_color": "globals\/colors?id=42fa5b4",
+                                    "ekit_double_button_one_hover_border_color": "globals\/colors?id=42fa5b4"
+                                },
+                                "ekit_dual_button_width_tablet": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "_element_custom_width_tablet": {
+                                    "unit": "%",
+                                    "size": 70,
+                                    "sizes": []
+                                },
+                                "_element_custom_width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_animation": "bounceInUp",
+                                "animation_duration": "slow"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-dual-button",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "f436720",
+                            "settings": {
+                                "boxed_width": {
+                                    "unit": "px",
+                                    "size": 1600,
+                                    "sizes": []
+                                },
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "150",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "content_width": "full",
+                                "margin_tablet": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "animation": "fadeInUp",
+                                "animation_duration": "slow"
+                            },
+                            "elements": [
+                                {
+                                    "id": "5d716b5f",
+                                    "settings": {
+                                        "title": "Trusted Partner:",
+                                        "align": "center",
+                                        "_flex_align_self": "flex-start",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=0e1c549",
+                                            "title_color": "globals\/colors?id=f74a39a"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "49a81196",
+                                    "settings": {
+                                        "carousel_name": "Image Carousel",
+                                        "carousel": [
+                                            {
+                                                "id": 367,
+                                                "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Logo-18.png"
+                                            },
+                                            {
+                                                "id": 368,
+                                                "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Logo-17.png"
+                                            },
+                                            {
+                                                "id": 369,
+                                                "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Logo-16.png"
+                                            },
+                                            {
+                                                "id": 370,
+                                                "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Logo-15.png"
+                                            },
+                                            {
+                                                "id": 371,
+                                                "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Logo-14.png"
+                                            },
+                                            {
+                                                "id": 372,
+                                                "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/Logo-13-1.png"
+                                            }
+                                        ],
+                                        "thumbnail_size": "full",
+                                        "slides_to_show": "5",
+                                        "navigation": "none"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "image-carousel",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "5f108df4",
+                    "settings": {
+                        "flex_direction": "column",
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": "50"
+                        },
+                        "background_background": "classic",
+                        "background_image": {
+                            "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/02\/9-1-1-1-1-1.png",
+                            "id": 867,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "background_position": "center center",
+                        "background_repeat": "no-repeat",
+                        "background_size": "contain",
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "-150",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "margin_tablet": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "animation": "fadeIn",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "11375e65",
+            "settings": {
+                "flex_direction": "column",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1600,
+                    "sizes": []
+                },
+                "background_background": "classic",
+                "background_overlay_image": {
+                    "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/BG-2-1.png",
+                    "id": 250,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "center center",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "contain",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "em",
+                    "top": "5",
+                    "right": "5",
+                    "bottom": "5",
+                    "left": "5",
+                    "isLinked": true
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "4",
+                    "right": "2",
+                    "bottom": "4",
+                    "left": "2",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "2",
+                    "right": "1",
+                    "bottom": "2",
+                    "left": "1",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary"
+                },
+                "flex_gap": {
+                    "column": "12",
+                    "row": "12",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 12
+                }
+            },
+            "elements": [
+                {
+                    "id": "3d94eae1",
+                    "settings": {
+                        "title": "Booking Appointment",
+                        "align": "center",
+                        "_padding": {
+                            "unit": "px",
+                            "top": "8",
+                            "right": "20",
+                            "bottom": "8",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "_flex_align_self": "center",
+                        "_background_background": "classic",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=d97c851",
+                            "title_color": "globals\/colors?id=f74a39a",
+                            "_background_color": "globals\/colors?id=4640e4c"
+                        },
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "466cfbdc",
+                    "settings": {
+                        "title": "Schedule Your Service",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=d12d863",
+                            "title_color": "globals\/colors?id=f74a39a"
+                        },
+                        "title_color": "#FFFFFF",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "12",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_element_width": "initial",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "align": "center",
+                        "_flex_align_self": "center",
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "16464548",
+                    "settings": {
+                        "editor": "<p>Quick and Easy Scheduling for Your Vehicle<\/p>",
+                        "__globals__": {
+                            "text_color": "globals\/colors?id=f74a39a",
+                            "typography_typography": "globals\/typography?id=292affe"
+                        },
+                        "align": "center",
+                        "_flex_align_self": "center",
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "55e8a11b",
+                    "settings": {
+                        "mf_form_id": "551***1738651029224",
+                        "_padding": {
+                            "unit": "px",
+                            "top": "24",
+                            "right": "24",
+                            "bottom": "24",
+                            "left": "24",
+                            "isLinked": true
+                        },
+                        "_background_background": "classic",
+                        "__globals__": {
+                            "_background_color": "globals\/colors?id=0520c60"
+                        },
+                        "_animation": "fadeIn",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "metform",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "26b954a0",
+            "settings": {
+                "flex_direction": "column",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1600,
+                    "sizes": []
+                },
+                "flex_gap": {
+                    "column": "40",
+                    "row": "40",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 40
+                },
+                "background_background": "classic",
+                "padding": {
+                    "unit": "em",
+                    "top": "5",
+                    "right": "5",
+                    "bottom": "5",
+                    "left": "5",
+                    "isLinked": true
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "4",
+                    "right": "2",
+                    "bottom": "4",
+                    "left": "2",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "2",
+                    "right": "1",
+                    "bottom": "2",
+                    "left": "1",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary"
+                }
+            },
+            "elements": [
+                {
+                    "id": "47426803",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "5d79dfc2",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "column": "12",
+                                    "row": "12",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 12
+                                },
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "661c3a27",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_direction": "row",
+                                        "flex_gap": {
+                                            "column": "12",
+                                            "row": "12",
+                                            "isLinked": true,
+                                            "unit": "px",
+                                            "size": 12
+                                        },
+                                        "margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "animation": "fadeInUp",
+                                        "animation_duration": "slow"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3773368",
+                                            "settings": {
+                                                "title": "Testimonials",
+                                                "align": "center",
+                                                "_padding": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "20",
+                                                    "bottom": "8",
+                                                    "left": "20",
+                                                    "isLinked": false
+                                                },
+                                                "_flex_align_self": "flex-start",
+                                                "_background_background": "classic",
+                                                "__globals__": {
+                                                    "typography_typography": "globals\/typography?id=d97c851",
+                                                    "title_color": "globals\/colors?id=f74a39a",
+                                                    "_background_color": "globals\/colors?id=4640e4c"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "heading",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "431ca5d8",
+                                            "settings": {
+                                                "title": "Succes Stories",
+                                                "align": "center",
+                                                "_padding": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "20",
+                                                    "bottom": "8",
+                                                    "left": "20",
+                                                    "isLinked": false
+                                                },
+                                                "_flex_align_self": "flex-start",
+                                                "_background_background": "classic",
+                                                "__globals__": {
+                                                    "typography_typography": "globals\/typography?id=d97c851",
+                                                    "title_color": "globals\/colors?id=f74a39a",
+                                                    "_background_color": "globals\/colors?id=30c9b49"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "heading",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "71f0abf2",
+                                    "settings": {
+                                        "title": "Trusted by Hundreds of Drivers",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=d12d863",
+                                            "title_color": "globals\/colors?id=f74a39a"
+                                        },
+                                        "title_color": "#FFFFFF",
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "12",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_element_width": "initial",
+                                        "_element_custom_width": {
+                                            "unit": "%",
+                                            "size": 100,
+                                            "sizes": []
+                                        },
+                                        "_animation": "fadeInUp",
+                                        "animation_duration": "slow"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "2a8923ad",
+                                    "settings": {
+                                        "editor": "<p>Read what our satisfied customers have to say about our products and services<\/p>",
+                                        "__globals__": {
+                                            "text_color": "globals\/colors?id=f74a39a",
+                                            "typography_typography": "globals\/typography?id=292affe"
+                                        },
+                                        "_animation": "fadeInUp",
+                                        "animation_duration": "slow"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "59dfbc2b",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "flex_justify_content": "flex-end",
+                                "flex_align_items": "flex-end",
+                                "flex_gap": {
+                                    "column": "8",
+                                    "row": "8",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 8
+                                },
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 28,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "animation": "bounceInUp",
+                                "animation_duration": "slow"
+                            },
+                            "elements": [
+                                {
+                                    "id": "39b51741",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "icon icon-chevron-left",
+                                            "library": "ekiticons"
+                                        },
+                                        "view": "stacked",
+                                        "size": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "icon_padding": {
+                                            "unit": "px",
+                                            "size": 22,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "primary_color": "globals\/colors?id=30c9b49",
+                                            "secondary_color": "globals\/colors?id=f74a39a",
+                                            "hover_primary_color": "globals\/colors?id=primary"
+                                        },
+                                        "_background_color_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_color_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_color_b_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_color_b_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_gradient_angle_tablet": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_gradient_angle_mobile": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_gradient_position_tablet": "",
+                                        "_background_gradient_position_mobile": "",
+                                        "_background_hover_color_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_color_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_color_b_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_color_b_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_gradient_angle_tablet": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_hover_gradient_angle_mobile": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_hover_gradient_position_tablet": "",
+                                        "_background_hover_gradient_position_mobile": ""
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "86d8d54",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "icon icon-chevron-right",
+                                            "library": "ekiticons"
+                                        },
+                                        "view": "stacked",
+                                        "size": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "icon_padding": {
+                                            "unit": "px",
+                                            "size": 22,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "primary_color": "globals\/colors?id=f74a39a",
+                                            "secondary_color": "globals\/colors?id=secondary",
+                                            "hover_primary_color": "globals\/colors?id=primary"
+                                        },
+                                        "_background_color_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_color_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_color_b_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_color_b_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_gradient_angle_tablet": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_gradient_angle_mobile": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_gradient_position_tablet": "",
+                                        "_background_gradient_position_mobile": "",
+                                        "_background_hover_color_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_color_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_color_b_stop_tablet": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_color_b_stop_mobile": {
+                                            "unit": "%"
+                                        },
+                                        "_background_hover_gradient_angle_tablet": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_hover_gradient_angle_mobile": {
+                                            "unit": "deg"
+                                        },
+                                        "_background_hover_gradient_position_tablet": "",
+                                        "_background_hover_gradient_position_mobile": ""
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "240f8939",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_gap": {
+                            "column": "32",
+                            "row": "32",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 32
+                        },
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [
+                        {
+                            "id": "78259975",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 60,
+                                    "sizes": []
+                                },
+                                "flex_gap": {
+                                    "column": "",
+                                    "row": "",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": null
+                                },
+                                "background_background": "classic",
+                                "background_image": {
+                                    "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/woman-posing-near-a-red-car-2023-11-27-05-07-27-utc.jpg",
+                                    "id": 177,
+                                    "size": "",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "background_position": "center center",
+                                "background_repeat": "no-repeat",
+                                "background_size": "cover",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "24463801",
+                            "settings": {
+                                "ekit_testimonial_data": [
+                                    {
+                                        "client_name": "John Michelle",
+                                        "_id": "c3182ba",
+                                        "designation": "Bussines Woman",
+                                        "review": "EngineWise saved me with their quick and reliable brake repair service! Affordable and honest service. \nMy car has never been better",
+                                        "client_photo": {
+                                            "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/beautiful-sexy-rich-business-woman-in-red-suit-sit-2024-10-15-07-23-46-utc.jpg",
+                                            "id": 132,
+                                            "size": "",
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "client_logo": {
+                                            "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/unnamed-file.png",
+                                            "id": 316,
+                                            "size": "",
+                                            "alt": "",
+                                            "source": "library"
+                                        }
+                                    },
+                                    {
+                                        "client_name": "John Michelle",
+                                        "designation": "Bussines Woman",
+                                        "review": "EngineWise saved me with their quick and reliable brake repair service! Affordable and honest service. \nMy car has never been better",
+                                        "client_photo": {
+                                            "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/happy-smiling-woman-driver-behind-the-wheel-red-ca-2024-02-09-17-08-46-utc_11zon.jpg",
+                                            "id": 146,
+                                            "size": "",
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "client_logo": {
+                                            "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/unnamed-file.png",
+                                            "id": 316,
+                                            "size": "",
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "_id": "c915082"
+                                    }
+                                ],
+                                "ekit_testimonial_layout_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "ekit_testimonial_layout_background_background": "classic",
+                                "__globals__": {
+                                    "ekit_testimonial_layout_background_color": "globals\/colors?id=751bbcc",
+                                    "ekit_testimonial_client_name_typography_typography": "globals\/typography?id=d12d863",
+                                    "ekit_testimonial_client_name_normal_color": "globals\/colors?id=f74a39a",
+                                    "ekit_testimonial_designation_typography_typography": "globals\/typography?id=6fa7a7c",
+                                    "ekit_testimonial_designation_normal_color": "globals\/colors?id=f74a39a",
+                                    "ekit_testimonial_description_typography_typography": "globals\/typography?id=f999d11",
+                                    "ekit_testimonial_description_color": "globals\/colors?id=f74a39a",
+                                    "ekit_testimonial_title_separator_color": "globals\/colors?id=primary"
+                                },
+                                "ekit_testimonial_slidetoshow_tablet": 1,
+                                "_background_color_stop_tablet": {
+                                    "unit": "%"
+                                },
+                                "_background_color_stop_mobile": {
+                                    "unit": "%"
+                                },
+                                "_background_color_b_stop_tablet": {
+                                    "unit": "%"
+                                },
+                                "_background_color_b_stop_mobile": {
+                                    "unit": "%"
+                                },
+                                "_background_gradient_angle_tablet": {
+                                    "unit": "deg"
+                                },
+                                "_background_gradient_angle_mobile": {
+                                    "unit": "deg"
+                                },
+                                "_background_gradient_position_tablet": "",
+                                "_background_gradient_position_mobile": "",
+                                "_background_hover_color_stop_tablet": {
+                                    "unit": "%"
+                                },
+                                "_background_hover_color_stop_mobile": {
+                                    "unit": "%"
+                                },
+                                "_background_hover_color_b_stop_tablet": {
+                                    "unit": "%"
+                                },
+                                "_background_hover_color_b_stop_mobile": {
+                                    "unit": "%"
+                                },
+                                "_background_hover_gradient_angle_tablet": {
+                                    "unit": "deg"
+                                },
+                                "_background_hover_gradient_angle_mobile": {
+                                    "unit": "deg"
+                                },
+                                "_background_hover_gradient_position_tablet": "",
+                                "_background_hover_gradient_position_mobile": ""
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-testimonial",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "53602712",
+            "settings": {
+                "flex_direction": "column",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1600,
+                    "sizes": []
+                },
+                "background_background": "classic",
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "url": "https:\/\/kit.createbigsupply.com\/enginewise\/wp-content\/uploads\/sites\/25\/2025\/01\/BG-2-1.png",
+                    "id": 250,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "center center",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "contain",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "em",
+                    "top": "5",
+                    "right": "5",
+                    "bottom": "5",
+                    "left": "5",
+                    "isLinked": true
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "4",
+                    "right": "2",
+                    "bottom": "4",
+                    "left": "2",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "2",
+                    "right": "1",
+                    "bottom": "2",
+                    "left": "1",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary"
+                },
+                "flex_gap": {
+                    "column": "12",
+                    "row": "12",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 12
+                }
+            },
+            "elements": [
+                {
+                    "id": "24a1e417",
+                    "settings": {
+                        "title": "FaQ\u2019s",
+                        "align": "center",
+                        "_padding": {
+                            "unit": "px",
+                            "top": "8",
+                            "right": "20",
+                            "bottom": "8",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "_flex_align_self": "center",
+                        "_background_background": "classic",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=d97c851",
+                            "title_color": "globals\/colors?id=f74a39a",
+                            "_background_color": "globals\/colors?id=4640e4c"
+                        },
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "422840da",
+                    "settings": {
+                        "title": "Your Questions, Answered with Care and Expertise",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=d12d863",
+                            "title_color": "globals\/colors?id=f74a39a"
+                        },
+                        "title_color": "#FFFFFF",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "12",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_element_width": "initial",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "align": "center",
+                        "_flex_align_self": "center",
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "27ddc70",
+                    "settings": {
+                        "editor": "<p>Find all the answers you need about our automotive services, tailored to keep your car running smoothly and hassle-free<\/p>",
+                        "__globals__": {
+                            "text_color": "globals\/colors?id=f74a39a",
+                            "typography_typography": "globals\/typography?id=292affe"
+                        },
+                        "align": "center",
+                        "_flex_align_self": "center",
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "4aa553ba",
+                    "settings": {
+                        "tabs": [
+                            {
+                                "tab_title": "Maintenance",
+                                "_id": "b1ccc4f"
+                            },
+                            {
+                                "tab_title": "Payments",
+                                "_id": "6fcd813"
+                            },
+                            {
+                                "tab_title": "Booking",
+                                "_id": "d769d23"
+                            },
+                            {
+                                "tab_title": "Warranty",
+                                "_id": "2835f66"
+                            }
+                        ],
+                        "tabs_direction": "inline-start",
+                        "tabs_justify_horizontal": "start",
+                        "tabs_title_background_color_background": "classic",
+                        "__globals__": {
+                            "tabs_title_background_color_color": "globals\/colors?id=751bbcc",
+                            "title_typography_typography": "globals\/typography?id=d97c851",
+                            "title_text_color": "globals\/colors?id=f74a39a",
+                            "title_text_color_hover": "globals\/colors?id=secondary",
+                            "tabs_title_background_color_hover_color": "globals\/colors?id=3f4dc8d",
+                            "title_text_color_active": "globals\/colors?id=secondary",
+                            "tabs_title_background_color_active_color": "globals\/colors?id=3f4dc8d"
+                        },
+                        "tabs_justify_vertical": "start",
+                        "tabs_title_spacing": {
+                            "unit": "px",
+                            "size": 50,
+                            "sizes": []
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "24",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_animation": "fadeInUp",
+                        "animation_duration": "slow"
+                    },
+                    "elements": [
+                        {
+                            "id": "65b3459b",
+                            "settings": {
+                                "_title": "Tab #1",
+                                "content_width": "full",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "166295e",
+                                    "settings": {
+                                        "ekit_accordion_items": [
+                                            {
+                                                "acc_title": "What services does your automotive center provide?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "yes",
+                                                "_id": "a62a063"
+                                            },
+                                            {
+                                                "acc_title": "How often should I service my car?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "f1d29e2"
+                                            },
+                                            {
+                                                "acc_title": "Do you provide warranty for your services?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "fe05ec2"
+                                            },
+                                            {
+                                                "acc_title": "Can I book an appointment online?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "e926a3c"
+                                            },
+                                            {
+                                                "acc_title": "What payment methods do you accept?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "6e1da0f"
+                                            },
+                                            {
+                                                "acc_title": " How long does a typical service take?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "b5f2286"
+                                            }
+                                        ],
+                                        "ekit_accordion_right_icons": {
+                                            "value": "fas fa-angle-down",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_right_icon_actives": {
+                                            "value": "fas fa-angle-up",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_background_background": "classic",
+                                        "ekit_accordion_background_close_background": "classic",
+                                        "ekit_accordion_title_padding": {
+                                            "unit": "px",
+                                            "top": "24",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_content_background_background": "classic",
+                                        "ekit_accordion_content_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "__globals__": {
+                                            "ekit_accordion_title_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_title_typography_typography": "globals\/typography?id=c33f1a5",
+                                            "ekit_accordion_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_content_typography_typography": "globals\/typography?id=292affe",
+                                            "ekit_accordion_content_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_content_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_title_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_background_close_color": "globals\/colors?id=141cb6b",
+                                            "ekit_accordion_title_border_close_color": "globals\/colors?id=24ffbe0",
+                                            "ekit_accordion_icon_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_icon_color": "globals\/colors?id=f74a39a"
+                                        },
+                                        "ekit_accordion_title_border_close_border": "solid",
+                                        "ekit_accordion_title_border_close_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_title_margin_bottom": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "ekit_accordion_title_border_open_border": "none",
+                                        "ekit_accordion_icon_typography_close": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "ekit_accordion_icon_typography": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "elementskit-accordion",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        },
+                        {
+                            "id": "6efdc0a6",
+                            "settings": {
+                                "_title": "Tab #1",
+                                "content_width": "full",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "3ecae8a",
+                                    "settings": {
+                                        "ekit_accordion_items": [
+                                            {
+                                                "acc_title": "What services does your automotive center provide?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "yes",
+                                                "_id": "a62a063"
+                                            },
+                                            {
+                                                "acc_title": "How often should I service my car?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "f1d29e2"
+                                            },
+                                            {
+                                                "acc_title": "Do you provide warranty for your services?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "fe05ec2"
+                                            },
+                                            {
+                                                "acc_title": "Can I book an appointment online?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "e926a3c"
+                                            },
+                                            {
+                                                "acc_title": "What payment methods do you accept?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "6e1da0f"
+                                            },
+                                            {
+                                                "acc_title": " How long does a typical service take?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "b5f2286"
+                                            }
+                                        ],
+                                        "ekit_accordion_right_icons": {
+                                            "value": "fas fa-angle-down",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_right_icon_actives": {
+                                            "value": "fas fa-angle-up",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_background_background": "classic",
+                                        "ekit_accordion_background_close_background": "classic",
+                                        "ekit_accordion_title_padding": {
+                                            "unit": "px",
+                                            "top": "24",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_content_background_background": "classic",
+                                        "ekit_accordion_content_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "__globals__": {
+                                            "ekit_accordion_title_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_title_typography_typography": "globals\/typography?id=c33f1a5",
+                                            "ekit_accordion_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_content_typography_typography": "globals\/typography?id=292affe",
+                                            "ekit_accordion_content_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_content_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_title_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_background_close_color": "globals\/colors?id=141cb6b",
+                                            "ekit_accordion_title_border_close_color": "globals\/colors?id=24ffbe0",
+                                            "ekit_accordion_icon_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_icon_color": "globals\/colors?id=f74a39a"
+                                        },
+                                        "ekit_accordion_title_border_close_border": "solid",
+                                        "ekit_accordion_title_border_close_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_title_margin_bottom": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "ekit_accordion_title_border_open_border": "none",
+                                        "ekit_accordion_icon_typography_close": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "ekit_accordion_icon_typography": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "elementskit-accordion",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        },
+                        {
+                            "id": "1528fbc0",
+                            "settings": {
+                                "_title": "Tab #1",
+                                "content_width": "full",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "b768ab8",
+                                    "settings": {
+                                        "ekit_accordion_items": [
+                                            {
+                                                "acc_title": "What services does your automotive center provide?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "yes",
+                                                "_id": "a62a063"
+                                            },
+                                            {
+                                                "acc_title": "How often should I service my car?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "f1d29e2"
+                                            },
+                                            {
+                                                "acc_title": "Do you provide warranty for your services?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "fe05ec2"
+                                            },
+                                            {
+                                                "acc_title": "Can I book an appointment online?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "e926a3c"
+                                            },
+                                            {
+                                                "acc_title": "What payment methods do you accept?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "6e1da0f"
+                                            },
+                                            {
+                                                "acc_title": " How long does a typical service take?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "b5f2286"
+                                            }
+                                        ],
+                                        "ekit_accordion_right_icons": {
+                                            "value": "fas fa-angle-down",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_right_icon_actives": {
+                                            "value": "fas fa-angle-up",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_background_background": "classic",
+                                        "ekit_accordion_background_close_background": "classic",
+                                        "ekit_accordion_title_padding": {
+                                            "unit": "px",
+                                            "top": "24",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_content_background_background": "classic",
+                                        "ekit_accordion_content_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "__globals__": {
+                                            "ekit_accordion_title_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_title_typography_typography": "globals\/typography?id=c33f1a5",
+                                            "ekit_accordion_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_content_typography_typography": "globals\/typography?id=292affe",
+                                            "ekit_accordion_content_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_content_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_title_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_background_close_color": "globals\/colors?id=141cb6b",
+                                            "ekit_accordion_title_border_close_color": "globals\/colors?id=24ffbe0",
+                                            "ekit_accordion_icon_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_icon_color": "globals\/colors?id=f74a39a"
+                                        },
+                                        "ekit_accordion_title_border_close_border": "solid",
+                                        "ekit_accordion_title_border_close_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_title_margin_bottom": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "ekit_accordion_title_border_open_border": "none",
+                                        "ekit_accordion_icon_typography_close": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "ekit_accordion_icon_typography": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "elementskit-accordion",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        },
+                        {
+                            "id": "4bfad296",
+                            "settings": {
+                                "_title": "Tab #1",
+                                "content_width": "full",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "507c9ead",
+                                    "settings": {
+                                        "ekit_accordion_items": [
+                                            {
+                                                "acc_title": "What services does your automotive center provide?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "yes",
+                                                "_id": "a62a063"
+                                            },
+                                            {
+                                                "acc_title": "How often should I service my car?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "f1d29e2"
+                                            },
+                                            {
+                                                "acc_title": "Do you provide warranty for your services?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "fe05ec2"
+                                            },
+                                            {
+                                                "acc_title": "Can I book an appointment online?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "e926a3c"
+                                            },
+                                            {
+                                                "acc_title": "What payment methods do you accept?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "6e1da0f"
+                                            },
+                                            {
+                                                "acc_title": " How long does a typical service take?",
+                                                "acc_content": "<p>We offer a wide range of services, including oil changes, tire rotations, brake repairs, engine diagnostics, battery replacements, and complete vehicle inspections.<\/p>",
+                                                "ekit_acc_is_active": "",
+                                                "_id": "b5f2286"
+                                            }
+                                        ],
+                                        "ekit_accordion_right_icons": {
+                                            "value": "fas fa-angle-down",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_right_icon_actives": {
+                                            "value": "fas fa-angle-up",
+                                            "library": "fa-solid"
+                                        },
+                                        "ekit_accordion_background_background": "classic",
+                                        "ekit_accordion_background_close_background": "classic",
+                                        "ekit_accordion_title_padding": {
+                                            "unit": "px",
+                                            "top": "24",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_content_background_background": "classic",
+                                        "ekit_accordion_content_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": false
+                                        },
+                                        "__globals__": {
+                                            "ekit_accordion_title_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_title_typography_typography": "globals\/typography?id=c33f1a5",
+                                            "ekit_accordion_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_content_typography_typography": "globals\/typography?id=292affe",
+                                            "ekit_accordion_content_color": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_content_background_color": "globals\/colors?id=6259e25",
+                                            "ekit_accordion_title_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_background_close_color": "globals\/colors?id=141cb6b",
+                                            "ekit_accordion_title_border_close_color": "globals\/colors?id=24ffbe0",
+                                            "ekit_accordion_icon_color_close": "globals\/colors?id=f74a39a",
+                                            "ekit_accordion_icon_color": "globals\/colors?id=f74a39a"
+                                        },
+                                        "ekit_accordion_title_border_close_border": "solid",
+                                        "ekit_accordion_title_border_close_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "ekit_accordion_title_margin_bottom": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "ekit_accordion_title_border_open_border": "none",
+                                        "ekit_accordion_icon_typography_close": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "ekit_accordion_icon_typography": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "elementskit-accordion",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        }
+                    ],
+                    "isInner": false,
+                    "widgetType": "nested-tabs",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
